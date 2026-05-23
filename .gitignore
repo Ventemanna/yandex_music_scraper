@@ -1,0 +1,5 @@
+.venv/
+chrome_profile/
+tracks.txt
+__pycache__/
+*.pyc
