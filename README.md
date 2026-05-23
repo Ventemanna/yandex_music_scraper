@@ -43,9 +43,11 @@ PLAYLIST_URL = "https://music.yandex.ru/playlists/lk.xxxxxxxx-xxxx-xxxx-xxxx-xxx
 make start
 ```
 
-**Без make** — установи зависимости вручную и запусти скрипт напрямую:
+**Без make** — создай виртуальное окружение, активируй его, установи зависимости и запусти скрипт:
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 playwright install chromium
 python main.py
